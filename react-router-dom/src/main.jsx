@@ -5,12 +5,16 @@ import App from './App.jsx'
 import { createBrowserRouter, createRoutesFromElements, Route, RouterProvider } from 'react-router-dom'
 import Header from './componets/Header/Header.jsx'
 import Home from './componets/Home/Home.jsx'
+import Layout from './Layout.jsx'
+import About from './About/About.jsx'
+import Contact from './componets/Contact/Contact.jsx'
 
 const router = createBrowserRouter(
   createRoutesFromElements(
-    <Route>
-      <Route path='/' element={<Layout.jsx/>}/>
-      <Route path='' element={<Home.jsx/>}/>
+      <Route path='/' element={<Layout />}>
+      <Route path='' element={<Home />}/>
+      <Route path='about' element={<About />}/>
+      <Route path='contact' element={<Contact />}/>
     </Route>
   )
 )
