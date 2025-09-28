@@ -8,6 +8,7 @@ import Home from './componets/Home/Home.jsx'
 import Layout from './Layout.jsx'
 import About from './About/About.jsx'
 import Contact from './componets/Contact/Contact.jsx'
+import User from './componets/User/User.jsx'
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -15,6 +16,7 @@ const router = createBrowserRouter(
       <Route path='' element={<Home />}/>
       <Route path='about' element={<About />}/>
       <Route path='contact' element={<Contact />}/>
+      <Route path='user/:userid' element={<User />}/>
     </Route>
   )
 )
